@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+discord.py
+PyGithub
+requests
+python-dotenv
+apscheduler
+pydantic
+praw
